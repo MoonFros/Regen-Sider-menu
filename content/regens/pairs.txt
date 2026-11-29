@@ -1,0 +1,18 @@
+# REGENS configuration. UTF-8. Edit with Sider stopped; restart after changes.
+# Options: intro_seconds is 0 (off) or 1-30. image_width is fraction of screen width.
+intro_seconds=7
+image_width=0.40
+# Each pair is one line, with six fields separated by | (do not use | inside a field):
+# current | legend | card filename | resemblance | current profile | legend profile
+# Profiles are qualitative observations, not official game ratings or measured statistics.
+pair=Jude Bellingham|Zinedine Zidane|bellingham_zidane.png|Powerful midfield carries and elegant close control.|Role: attacking midfielder; carries: driving; presence: physical|Role: attacking midfielder; carries: gliding; presence: composed
+pair=Lamine Yamal|Lionel Messi|yamal_messi.png|Left-footed right-wing dribbling and creative passing.|Role: right winger; foot: left; creation: incisive|Role: forward / right wing; foot: left; creation: incisive
+pair=Kylian Mbappe|Ronaldo Nazario (R9)|mbappe_ronaldo.png|Explosive acceleration and direct penalty-area finishing.|Role: forward; acceleration: explosive; finishing: direct|Role: striker; acceleration: explosive; finishing: clinical
+pair=Pedri|Andres Iniesta|pedri_iniesta.png|Tight-space turns and calm combinations through midfield.|Role: central midfielder; touch: close; passing: inventive|Role: central midfielder; touch: close; passing: inventive
+pair=Eduardo Camavinga|Claude Makelele|camavinga_makelele.png|Ball-winning range and defensive cover in midfield.|Role: midfielder; defending: mobile; build-up: progressive|Role: holding midfielder; defending: positional; build-up: simple
+pair=Jamal Musiala|Kaka|musiala_kaka.png|Upright dribbling and surges through central spaces.|Role: attacking midfielder; dribble: elusive; runs: central|Role: attacking midfielder; dribble: powerful; runs: central
+pair=Endrick|Ronaldo Nazario (R9)|endrick_ronaldo.png|Brazilian striker instincts and powerful bursts toward goal.|Role: striker; movement: direct; shooting: powerful|Role: striker; movement: direct; shooting: clinical
+pair=Florian Wirtz|Mesut Ozil|wirtz_ozil.png|Vision between the lines and finely weighted final passes.|Role: attacking midfielder; vision: inventive; final ball: precise|Role: attacking midfielder; vision: inventive; final ball: delicate
+pair=Rodrygo|Robinho|rodrygo_robinho.png|Brazilian wing flair, quick feet and one-on-one skill.|Role: winger / forward; dribble: agile; style: improvisational|Role: winger / forward; dribble: agile; style: improvisational
+pair=Gavi|Xavi|gavi_xavi.png|Short-passing combinations and assertive midfield movement.|Role: central midfielder; passing: short; tempo: energetic|Role: central midfielder; passing: short; tempo: controlled
+pair=Erling Haaland|Didier Drogba|haaland_drogba.png|Physical centre-forward play and forceful finishing.|Role: striker; frame: powerful; finishing: forceful|Role: striker; frame: powerful; finishing: forceful
